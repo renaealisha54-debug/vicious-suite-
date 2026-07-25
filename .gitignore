@@ -1,0 +1,22 @@
+# Dependencies
+node_modules/
+
+# Env / secrets - never commit API keys
+.env
+.env.local
+.env.*.local
+*.key
+
+# Next.js build output (per-module, if built locally)
+.next/
+out/
+
+# Android / Gradle build output (android/ has its own .gitignore too)
+android/app/build/
+android/.gradle/
+*.apk
+*.aab
+
+# OS / editor junk
+.DS_Store
+*.log
